@@ -28,6 +28,18 @@ pnpm dev
 
 Open [http://localhost:3001](http://localhost:3001) in your browser to see the web application.
 
+## Search exercise
+
+The web app is pre-wired as a small client-side catalog search. It includes:
+
+- A controlled search input and result list
+- A `/api?query=...` route that returns filtered catalog items
+- A fetch helper with no artificial delay
+- Loading, empty, error, and stale-request handling
+- An intentionally incomplete `useDebounce` hook at `apps/web/src/hooks/use-debounce.ts`
+
+The candidate exercise is to implement the debounce behavior in the hook without changing the surrounding search flow.
+
 
 
 ## Project Structure

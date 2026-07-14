@@ -1,2 +1,9 @@
 node_modules
 .turbo
+
+# local tooling / agent artifacts
+.agents/
+.claude/
+.pnpm-store/
+.migration/
+skills-lock.json

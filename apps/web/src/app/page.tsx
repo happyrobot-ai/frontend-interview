@@ -1,8 +1,5 @@
-"use client"
+import { SearchExercise } from "@/components/search-exercise";
 
 export default function Home() {
-
-  return (
-    <>Hello World!</>
-  );
+	return <SearchExercise />;
 }
