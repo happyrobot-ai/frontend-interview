@@ -4,7 +4,7 @@ export function SearchExercise() {
 			<div className="space-y-2">
 				<h1 className="font-medium">Pattern library search</h1>
 				<p className="text-muted-foreground">
-					Build the search experience for the catalog.
+					Build the search experience for fruits.
 				</p>
 			</div>
 		</main>
