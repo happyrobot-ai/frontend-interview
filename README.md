@@ -32,7 +32,7 @@ Open [http://localhost:3001](http://localhost:3001) in your browser to see the w
 
 The web app provides a minimal starting point for building a catalog search experience. The candidate owns the interface, data fetching, filtering, debouncing, and loading, empty, and error states.
 
-The `GET /api` route waits two seconds to make asynchronous states observable, then returns the catalog fixture defined in the route. It does not accept or apply a query; filtering belongs in the client.
+The API route is intentionally empty. The candidate should define the `GET` handler and add a two-second promise delay that resolves `null` so asynchronous states are observable.
 
 The starter intentionally does not include a prebuilt input, result card, skeleton, search hook, or search-state implementation. Use the existing UI primitives or build the presentation from scratch.
 
