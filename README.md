@@ -30,15 +30,11 @@ Open [http://localhost:3001](http://localhost:3001) in your browser to see the w
 
 ## Search exercise
 
-The web app is pre-wired as a small client-side catalog search. It includes:
+The web app provides a minimal starting point for building a catalog search experience. The candidate owns the interface, data fetching, filtering, debouncing, and loading, empty, and error states.
 
-- A controlled search input and result list
-- A `/api?query=...` route that returns filtered catalog items
-- A fetch helper with no artificial delay
-- Loading, empty, error, and stale-request handling
-- An intentionally incomplete `useDebounce` hook at `apps/web/src/hooks/use-debounce.ts`
+The `GET /api` route waits two seconds to make asynchronous states observable, then returns the catalog fixture defined in the route. It does not accept or apply a query; filtering belongs in the client.
 
-The candidate exercise is to implement the debounce behavior in the hook without changing the surrounding search flow.
+The starter intentionally does not include a prebuilt input, result card, skeleton, search hook, or search-state implementation. Use the existing UI primitives or build the presentation from scratch.
 
 
 
