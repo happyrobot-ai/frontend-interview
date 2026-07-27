@@ -34,6 +34,8 @@ The web app provides a minimal starting point for building a catalog search expe
 
 The API route is intentionally empty. The candidate should define the `GET` handler and add a two-second promise delay that resolves `null` so asynchronous states are observable.
 
+The catalog fixture is available in `apps/web/src/lib/catalog-data.ts` for the candidate to import from the route or use in another server-side approach.
+
 The starter intentionally does not include a prebuilt input, result card, skeleton, search hook, or search-state implementation. Use the existing UI primitives or build the presentation from scratch.
 
 
